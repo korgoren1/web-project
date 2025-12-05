@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiments – Motion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Motion Experiments</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="diagrams.html">Diagrams</a></li>
+<li><a href="experiments.html">Experiments</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+<li><a href="calculators.html">Calculators</a></li>
+<li><a href="simulation.html">Simulation</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section>
+<h2>1. Measuring Speed on a Track</h2>
+<p><strong>Objective:</strong> Calculate speed of an object.</p>
+<ol>
+<li>Mark a straight track (10–20 m).</li>
+<li>Use a stopwatch to record the time taken by an object.</li>
+<li>Use formula: <code>Speed = Distance / Time</code>.</li>
+<li>Record results in a table for different trials.</li>
+</ol>
+</section>
+
+<section>
+<h2>2. Free Fall Experiment</h2>
+<p><strong>Objective:</strong> Determine acceleration due to gravity.</p>
+<ol>
+<li>Drop a small object from a known height.</li>
+<li>Measure the time to hit the ground using a stopwatch.</li>
+<li>Calculate acceleration: <code>a = 2 × height / t²</code>.</li>
+<li>Compare results with 9.8 m/s².</li>
+</ol>
+</section>
+
+<section>
+<h2>3. Ball Rolling Down a Ramp</h2>
+<p><strong>Objective:</strong> Observe acceleration on an inclined plane.</p>
+<ol>
+<li>Set up a smooth ramp at an angle.</li>
+<li>Release a ball from top; measure time at intervals.</li>
+<li>Record distance and time; calculate speed and acceleration.</li>
+<li>Plot distance-time and velocity-time graphs.</li>
+</ol>
+</section>
+
+<section>
+<h2>4. Pendulum Motion</h2>
+<p><strong>Objective:</strong> Understand periodic motion and acceleration.</p>
+<ol>
+<li>Set up a simple pendulum with string and weight.</li>
+<li>Measure time for several oscillations.</li>
+<li>Calculate period and compare with theoretical formula: <code>T = 2π√(L/g)</code>.</li>
+</ol>
+</section>
+
+<section>
+<h2>5. Observing Newton’s Laws</h2>
+<p>Using small carts or trolleys:</p>
+<ul>
+<li>Push with different forces → observe acceleration.</li>
+<li>Observe reaction forces on colliding trolleys.</li>
+<li>Record and analyze results.</li>
+</ul>
+</section>
+
+</main>
+
+<h2>Experiment Results</h2>
+<canvas id="resultsChart" width="600" height="400"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctx = document.getElementById('resultsChart').getContext('2d');
+const resultsChart = new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Trial 1','Trial 2','Trial 3','Trial 4'],
+        datasets: [{
+            label: 'Distance (m) vs Time (s)',
+            data: [5,10,15,20],
+            borderColor: 'rgba(255,99,132,1)',
+            backgroundColor: 'rgba(255,99,132,0.2)',
+            fill: true,
+            tension:0.2
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: { legend: { display: true } },
+        scales: { 
+            y: { beginAtZero: true, title: { display:true, text:'Distance (m)'}},
+            x: { title: { display:true, text:'Time (s)'}}
+        }
+    }
+});
+</script>
+
+
+<footer>
+<p>&copy; 2025 Physics Learning Portal</p>
+</footer>
+</body>
+</html>

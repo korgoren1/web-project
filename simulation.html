@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simulation – Motion</title>
+<link rel="stylesheet" href="style.css">
+<script src="simulation.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Motion Simulation</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="diagrams.html">Diagrams</a></li>
+<li><a href="experiments.html">Experiments</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+<li><a href="calculators.html">Calculators</a></li>
+<li><a href="simulation.html">Simulation</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section>
+<h2>1. Particle Acceleration Simulation</h2>
+<canvas id="particleCanvas" width="800" height="200"></canvas>
+<p>Red ball accelerates across the screen showing increasing speed over time.</p>
+</section>
+
+<section>
+<h2>2. Distance-Time Graph Simulation</h2>
+<canvas id="graphCanvas" width="800" height="300" style="border:1px solid #333;"></canvas>
+<button onclick="plotGraph()">Plot Sample Graph</button>
+<p>Shows distance increasing with time. Slope = speed.</p>
+</section>
+
+<section>
+<h2>3. Free Fall Simulation</h2>
+<canvas id="fallCanvas" width="800" height="200"></canvas>
+<p>Object falls under gravity with increasing velocity.</p>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2025 Physics Learning Portal</p>
+</footer>
+</body>
+</html>

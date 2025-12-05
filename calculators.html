@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calculators – Motion</title>
+<link rel="stylesheet" href="style.css">
+<script src="calculators.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Motion Calculators</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="diagrams.html">Diagrams</a></li>
+<li><a href="experiments.html">Experiments</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+<li><a href="calculators.html">Calculators</a></li>
+<li><a href="simulation.html">Simulation</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section>
+<h2>1. Speed Calculator</h2>
+<p>Calculate speed of an object using distance and time:</p>
+<input type="number" id="distance" placeholder="Distance (m)">
+<input type="number" id="time" placeholder="Time (s)">
+<button onclick="calculateSpeed()">Calculate Speed</button>
+<p id="speedResult"></p>
+</section>
+
+<section>
+<h2>2. Velocity Calculator</h2>
+<p>Calculate velocity using displacement and time:</p>
+<input type="number" id="displacement" placeholder="Displacement (m)">
+<input type="number" id="vTime" placeholder="Time (s)">
+<button onclick="calculateVelocity()">Calculate Velocity</button>
+<p id="velocityResult"></p>
+</section>
+
+<section>
+<h2>3. Acceleration Calculator</h2>
+<p>Calculate acceleration from change in velocity and time:</p>
+<input type="number" id="changeVelocity" placeholder="Δ Velocity (m/s)">
+<input type="number" id="aTime" placeholder="Time (s)">
+<button onclick="calculateAcceleration()">Calculate Acceleration</button>
+<p id="accelerationResult"></p>
+</section>
+
+<section>
+<h2>4. Equation of Motion Calculator</h2>
+<p>Calculate final velocity using u, a, t:</p>
+<input type="number" id="initialVelocity" placeholder="Initial Velocity u (m/s)">
+<input type="number" id="acceleration" placeholder="Acceleration a (m/s²)">
+<input type="number" id="time" placeholder="Time t (s)">
+<button onclick="calculateFinalVelocity()">Final Velocity</button>
+<p id="finalVelocityResult"></p>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2025 Physics Learning Portal</p>
+</footer>
+</body>
+</html>
